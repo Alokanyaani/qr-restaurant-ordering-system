@@ -1,0 +1,1 @@
+-- Seed data is created through the app: register an owner, then add menu items and tables.
